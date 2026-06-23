@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Свържете се с ресторант Родина в Мездра за резервация, музикална вечер или личен повод.">
+    <title>Контакти | Ресторант Родина</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <script>document.documentElement.classList.add("js");</script>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-wrap">
+            <a class="logo" href="index.html" aria-label="Ресторант Родина - начало">
+                <span class="logo-mark">Р</span>
+                <span>
+                    <strong>Родина</strong>
+                    <small>Ресторант · Мездра</small>
+                </span>
+            </a>
+
+            <button class="menu-toggle" type="button" aria-label="Отвори менюто"
+                    aria-expanded="false" aria-controls="site-navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="site-nav" id="site-navigation" aria-label="Основна навигация">
+                <a href="index.html">Начало</a>
+                <a href="menu.html">Меню</a>
+                <a href="about.html">За нас</a>
+                <a class="active" href="contact.html" aria-current="page">Контакти</a>
+                <a class="nav-cta" href="#inquiry-form">Направи запитване</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="inner-hero contact-hero">
+            <div class="container inner-hero-content reveal">
+                <p class="eyebrow">Вашата маса ви очаква</p>
+                <h1>Нека планираме хубав повод</h1>
+                <p>
+                    За резервация, музикална вечер или лично събитие
+                    ни изпратете запитване и ще уточним детайлите заедно.
+                </p>
+            </div>
+            <span class="hero-word" aria-hidden="true">Здравей</span>
+        </section>
+
+        <section class="contact-details section">
+            <div class="container contact-details-grid">
+                <div class="contact-heading reveal">
+                    <p class="eyebrow dark">Свържете се с нас</p>
+                    <h2>Добре дошли в „Родина“</h2>
+                    <p>
+                        Телефонът, имейлът и точният адрес по-долу са примерни.
+                        Заменете ги с официалните данни преди публикуване на сайта.
+                    </p>
+                </div>
+
+                <div class="contact-cards">
+                    <article class="contact-card reveal">
+                        <span class="contact-card-number">01</span>
+                        <p>Телефон</p>
+                        <a href="tel:+359881234567">+359 88 123 4567</a>
+                        <small>Примерен номер</small>
+                    </article>
+                    <article class="contact-card reveal">
+                        <span class="contact-card-number">02</span>
+                        <p>Имейл</p>
+                        <a href="mailto:reservations@rodina-mezdra.bg">reservations@rodina-mezdra.bg</a>
+                        <small>Примерен имейл</small>
+                    </article>
+                    <article class="contact-card reveal">
+                        <span class="contact-card-number">03</span>
+                        <p>Адрес</p>
+                        <strong>гр. Мездра, централен район</strong>
+                        <small>Добавете точния адрес</small>
+                    </article>
+                    <article class="contact-card reveal">
+                        <span class="contact-card-number">04</span>
+                        <p>Работно време</p>
+                        <strong>Всеки ден · 11:00 – 00:00</strong>
+                        <small>Примерно работно време</small>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="inquiry-section section" id="inquiry-form">
+            <div class="container inquiry-layout">
+                <div class="inquiry-copy reveal">
+                    <p class="eyebrow">Разкажете ни</p>
+                    <h2>Какво планирате?</h2>
+                    <p>
+                        Изберете вида на запитването и попълнете основните детайли.
+                        Формата е демонстрационна и все още не изпраща данни.
+                    </p>
+
+                    <div class="occasion-list">
+                        <div><span>✦</span> Резервация на маса</div>
+                        <div><span>✦</span> Сватба или годеж</div>
+                        <div><span>✦</span> Рожден ден или юбилей</div>
+                        <div><span>✦</span> Кръщене или фирмено събитие</div>
+                    </div>
+                </div>
+
+                <form class="reservation-form reveal" id="reservation-form">
+                    <fieldset class="inquiry-types">
+                        <legend>Вид запитване</legend>
+                        <label>
+                            <input type="radio" name="inquiryType" value="table" checked>
+                            <span>Маса</span>
+                        </label>
+                        <label>
+                            <input type="radio" name="inquiryType" value="event">
+                            <span>Личен повод</span>
+                        </label>
+                    </fieldset>
+
+                    <div class="form-grid">
+                        <div class="form-field">
+                            <label for="guest-name">Име и фамилия</label>
+                            <input type="text" id="guest-name" name="guestName" autocomplete="name" required>
+                        </div>
+                        <div class="form-field">
+                            <label for="guest-phone">Телефон</label>
+                            <input type="tel" id="guest-phone" name="guestPhone" autocomplete="tel" required>
+                        </div>
+                        <div class="form-field">
+                            <label for="guest-email">Имейл</label>
+                            <input type="email" id="guest-email" name="guestEmail" autocomplete="email">
+                        </div>
+                        <div class="form-field">
+                            <label for="guest-count">Брой гости</label>
+                            <input type="number" id="guest-count" name="guestCount" min="1" max="250" required>
+                        </div>
+                        <div class="form-field">
+                            <label for="reservation-date">Предпочитана дата</label>
+                            <input type="date" id="reservation-date" name="reservationDate" required>
+                        </div>
+                        <div class="form-field">
+                            <label for="reservation-time">Час</label>
+                            <input type="time" id="reservation-time" name="reservationTime" required>
+                        </div>
+                        <div class="form-field event-only" hidden>
+                            <label for="occasion">Вид повод</label>
+                            <select id="occasion" name="occasion">
+                                <option value="">Изберете повод</option>
+                                <option>Сватба или годеж</option>
+                                <option>Рожден ден или юбилей</option>
+                                <option>Кръщене</option>
+                                <option>Фирмено събитие</option>
+                                <option>Друг повод</option>
+                            </select>
+                        </div>
+                        <div class="form-field form-field-full">
+                            <label for="guest-message">Допълнителни детайли</label>
+                            <textarea id="guest-message" name="guestMessage" rows="5"
+                                      placeholder="Разкажете ни какво си представяте..."></textarea>
+                        </div>
+                    </div>
+
+                    <button class="button button-primary form-submit" type="submit">
+                        Изпрати запитване
+                    </button>
+                    <p class="form-status" id="form-status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+
+        <section class="location-section">
+            <div class="location-map" aria-label="Декоративна карта на Мездра">
+                <div class="map-road road-one"></div>
+                <div class="map-road road-two"></div>
+                <div class="map-road road-three"></div>
+                <div class="map-river"></div>
+                <div class="map-pin reveal">
+                    <span><b>Р</b></span>
+                    <strong>Ресторант „Родина“</strong>
+                    <small>Мездра</small>
+                </div>
+            </div>
+            <div class="location-panel reveal">
+                <p class="eyebrow dark">Как да ни намерите</p>
+                <h2>В сърцето на Мездра</h2>
+                <p>
+                    Тук може да бъде добавена истинска Google карта,
+                    след като разполагаме с точния официален адрес.
+                </p>
+                <a class="button button-dark" href="tel:+359881234567">Обади се за упътване</a>
+            </div>
+        </section>
+
+        <section class="final-cta section">
+            <div class="container cta-inner reveal">
+                <div>
+                    <p class="eyebrow dark">Петък и събота</p>
+                    <h2>Музика, танци и настроение</h2>
+                    <p>Попитайте за програмата и резервирайте маса за вечер с оркестър.</p>
+                </div>
+                <a class="button button-dark" href="tel:+359881234567">Резервирай по телефона</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <strong>Родина</strong>
+                <span>Ресторант · Мездра</span>
+            </div>
+            <p>Лични поводи · Обедно меню · Музикални вечери</p>
+            <p>&copy; 2026 Ресторант „Родина“</p>
+        </div>
+    </footer>
+
+    <script src="js/scripts.js"></script>
+</body>
+</html>

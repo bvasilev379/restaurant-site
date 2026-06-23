@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Меню на ресторант Родина в Мездра - традиционна кухня, обедни предложения и специалитети.">
+    <title>Меню | Ресторант Родина</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <script>document.documentElement.classList.add("js");</script>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-wrap">
+            <a class="logo" href="index.html" aria-label="Ресторант Родина - начало">
+                <span class="logo-mark">Р</span>
+                <span>
+                    <strong>Родина</strong>
+                    <small>Ресторант · Мездра</small>
+                </span>
+            </a>
+
+            <button class="menu-toggle" type="button" aria-label="Отвори менюто"
+                    aria-expanded="false" aria-controls="site-navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="site-nav" id="site-navigation" aria-label="Основна навигация">
+                <a href="index.html">Начало</a>
+                <a class="active" href="menu.html" aria-current="page">Меню</a>
+                <a href="about.html">За нас</a>
+                <a href="contact.html">Контакти</a>
+                <a class="nav-cta" href="contact.html">Направи запитване</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="inner-hero menu-hero">
+            <div class="container inner-hero-content reveal">
+                <p class="eyebrow">Вкусът на „Родина“</p>
+                <h1>Меню с характер</h1>
+                <p>Познати български вкусове, сезонни продукти и щипка съвременно вдъхновение.</p>
+            </div>
+            <span class="hero-word" aria-hidden="true">Вкус</span>
+        </section>
+
+        <section class="menu-section section">
+            <div class="container">
+                <div class="menu-intro reveal">
+                    <div>
+                        <p class="eyebrow dark">Подбрано за вас</p>
+                        <h2>От нашата кухня</h2>
+                    </div>
+                    <p>
+                        Това е примерно рекламно меню. Ястията и цените могат
+                        лесно да бъдат заменени с актуалните предложения на ресторанта.
+                    </p>
+                </div>
+
+                <div class="menu-filters reveal" role="group" aria-label="Филтриране на менюто">
+                    <button class="filter-button active" type="button" data-filter="all" aria-pressed="true">Всички</button>
+                    <button class="filter-button" type="button" data-filter="salads" aria-pressed="false">Салати</button>
+                    <button class="filter-button" type="button" data-filter="mains" aria-pressed="false">Основни</button>
+                    <button class="filter-button" type="button" data-filter="grill" aria-pressed="false">Скара</button>
+                    <button class="filter-button" type="button" data-filter="desserts" aria-pressed="false">Десерти</button>
+                </div>
+
+                <div class="dish-grid">
+                    <article class="dish-card reveal" data-category="salads">
+                        <div class="dish-number">01</div>
+                        <div class="dish-content">
+                            <div class="dish-title">
+                                <h3>Шопска салата</h3>
+                                <span>10.90 лв.</span>
+                            </div>
+                            <p>Домати, краставици, печена чушка, лук, магданоз и сирене.</p>
+                        </div>
+                    </article>
+
+                    <article class="dish-card reveal" data-category="salads">
+                        <div class="dish-number">02</div>
+                        <div class="dish-content">
+                            <div class="dish-title">
+                                <h3>Салата „Родина“</h3>
+                                <span>14.90 лв.</span>
+                            </div>
+                            <p>Микс зелени салати, розов домат, печено сирене, орехи и меден дресинг.</p>
+                        </div>
+                    </article>
+
+                    <article class="dish-card reveal" data-category="mains">
+                        <div class="dish-number">03</div>
+                        <div class="dish-content">
+                            <div class="dish-title">
+                                <h3>Телешко по домашному</h3>
+                                <span>24.90 лв.</span>
+                            </div>
+                            <p>Бавно готвено телешко, кореноплодни зеленчуци и кадифено картофено пюре.</p>
+                        </div>
+                    </article>
+
+                    <article class="dish-card reveal" data-category="mains">
+                        <div class="dish-number">04</div>
+                        <div class="dish-content">
+                            <div class="dish-title">
+                                <h3>Пиле с билки</h3>
+                                <span>19.90 лв.</span>
+                            </div>
+                            <p>Крехко пилешко филе, билково масло, сезонни зеленчуци и сос от печен чесън.</p>
+                        </div>
+                    </article>
+
+                    <article class="dish-card reveal" data-category="grill">
+                        <div class="dish-number">05</div>
+                        <div class="dish-content">
+                            <div class="dish-title">
+                                <h3>Мешана скара</h3>
+                                <span>23.90 лв.</span>
+                            </div>
+                            <p>Кебапче, кюфте, свински врат, наденица, пържени картофи и домашна лютеница.</p>
+                        </div>
+                    </article>
+
+                    <article class="dish-card reveal" data-category="grill">
+                        <div class="dish-number">06</div>
+                        <div class="dish-content">
+                            <div class="dish-title">
+                                <h3>Свински ребра</h3>
+                                <span>25.90 лв.</span>
+                            </div>
+                            <p>Бавно печени ребра с опушен сос, картофи с розмарин и свежа салата.</p>
+                        </div>
+                    </article>
+
+                    <article class="dish-card reveal" data-category="desserts">
+                        <div class="dish-number">07</div>
+                        <div class="dish-content">
+                            <div class="dish-title">
+                                <h3>Домашна бисквитена торта</h3>
+                                <span>8.90 лв.</span>
+                            </div>
+                            <p>Нежен млечен крем, какаови бисквити, шоколад и печени лешници.</p>
+                        </div>
+                    </article>
+
+                    <article class="dish-card reveal" data-category="desserts">
+                        <div class="dish-number">08</div>
+                        <div class="dish-content">
+                            <div class="dish-title">
+                                <h3>Тиквеник с орехи</h3>
+                                <span>7.90 лв.</span>
+                            </div>
+                            <p>Хрупкави кори, ароматна тиква, канела, орехи и топка ванилов сладолед.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="lunch-section section">
+            <div class="container lunch-layout">
+                <div class="lunch-copy reveal">
+                    <p class="eyebrow">Всеки делник</p>
+                    <h2>Обедно меню</h2>
+                    <p>
+                        Всеки ден подготвяме различни супи, основни ястия
+                        и десерти за вкусна и спокойна обедна почивка.
+                    </p>
+                    <div class="lunch-hours">
+                        <span>Понеделник – петък</span>
+                        <strong>11:30 – 15:00</strong>
+                    </div>
+                </div>
+
+                <div class="daily-menu reveal">
+                    <p class="daily-label">Примерно предложение</p>
+                    <div><span>Пилешка супа</span><strong>5.20 лв.</strong></div>
+                    <div><span>Мусака с кисело мляко</span><strong>9.80 лв.</strong></div>
+                    <div><span>Свинско с ориз</span><strong>10.90 лв.</strong></div>
+                    <div><span>Крем карамел</span><strong>4.80 лв.</strong></div>
+                    <a class="text-link light" href="contact.html">Попитайте за днешното меню <span>→</span></a>
+                </div>
+            </div>
+        </section>
+
+        <section class="chef-section section">
+            <div class="container chef-layout">
+                <div class="chef-image-wrap reveal">
+                    <div class="chef-frame">
+                        <img src="images/chef-nikolay.png" alt="Примерен портрет на главния готвач"
+                             width="1023" height="1537" loading="lazy" decoding="async">
+                    </div>
+                    <span class="chef-stamp">От сърце<br>за вашата трапеза</span>
+                </div>
+
+                <div class="chef-copy reveal">
+                    <p class="eyebrow dark">Лицето зад вкуса</p>
+                    <h2>Шеф Николай Петров</h2>
+                    <p class="chef-role">Главен готвач · примерно име</p>
+                    <blockquote>
+                        „Добрата храна започва с уважение към продукта
+                        и завършва с усмивката на госта.“
+                    </blockquote>
+                    <p>
+                        В менюто шеф Николай съчетава любимите български рецепти
+                        с по-лек и съвременен прочит. Фокусът му е върху сезонните
+                        продукти, чистия вкус и ястията, които събират хората около масата.
+                    </p>
+                    <a class="button button-dark" href="contact.html">Резервирай маса</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="final-cta section">
+            <div class="container cta-inner reveal">
+                <div>
+                    <p class="eyebrow dark">Вашата маса ви очаква</p>
+                    <h2>Готови ли сте за нещо вкусно?</h2>
+                    <p>Резервирайте маса или обсъдете меню за вашия личен повод.</p>
+                </div>
+                <a class="button button-dark" href="contact.html">Направи резервация</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <strong>Родина</strong>
+                <span>Ресторант · Мездра</span>
+            </div>
+            <p>Лични поводи · Обедно меню · Музикални вечери</p>
+            <p>&copy; 2026 Ресторант „Родина“</p>
+        </div>
+    </footer>
+
+    <script src="js/scripts.js"></script>
+</body>
+</html>
